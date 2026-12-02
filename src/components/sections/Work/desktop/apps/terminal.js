@@ -1,4 +1,4 @@
-import { DESKTOP, PROFILES, PROJECTS, SITE, SKILLS } from '@/content'
+import { DESKTOP, PROFILES, PROJECTS, SITE, SKILL_AREAS } from '@/content'
 
 const T = DESKTOP.terminal
 
@@ -45,7 +45,7 @@ export function runCommand(input, now = new Date()) {
       return { lines: [], open: rest }
     }
     case 'skills':
-      return { lines: [SKILLS.join(' · ')] }
+      return { lines: SKILL_AREAS.map((area) => `- ${area}`) }
     case 'contact':
       return { lines: [SITE.email, ...PROFILES.map((p) => `${p.label}: ${p.href}`)] }
     case 'echo':

@@ -45,6 +45,8 @@ export default function Terminal({ os, id }) {
   return (
     <div
       className="terminal"
+      // la rotella scorre il terminale, non la pagina (Lenis lo lascia allo scroll nativo)
+      data-lenis-prevent
       onPointerUp={() => getSelection().isCollapsed && inputRef.current?.focus({ preventScroll: true })}
     >
       {lines.map((line, i) => (

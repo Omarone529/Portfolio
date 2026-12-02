@@ -8,6 +8,8 @@
   --os-text: #fff;
   padding: 0.7em;
   overflow-y: auto;
+  /* arrivati in fondo (o in cima) la rotella non passa alla pagina */
+  overscroll-behavior: contain;
   background: #16161a;
   font-family: ui-monospace, Menlo, monospace;
   cursor: text;
