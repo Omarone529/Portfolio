@@ -30,22 +30,55 @@ export const PROFILES = [
   { label: 'Instagram', href: 'https://www.instagram.com/omar_bayadi/' },
 ]
 
-/** Competenze dichiarate nei dati strutturati (knowsAbout). */
+/** Le competenze come le stampa il comando `skills` del terminale: frasi intere, una per riga. */
+export const SKILL_AREAS = [
+  'Architetture e sistemi operativi, Linux compreso',
+  'Networking',
+  'Sicurezza informatica',
+  'Sviluppo di applicazioni con Java',
+  'Sviluppo di applicazioni con Visual Studio e C#',
+  'Sviluppo di applicazioni con Python',
+  'Sviluppo web con JavaScript e TypeScript',
+  'Sviluppo di interfacce con React, Next.js e Angular',
+  'Animazioni e grafica 3D sul web con Three.js',
+  'Sviluppo web con strumenti open source',
+  'Sviluppo web in ambiente C# .NET e Django',
+  'Sviluppo di API con FastAPI',
+  'Programmazione di applicazioni mobile Android e multipiattaforma con Flutter',
+  'Sviluppo di applicazioni desktop con Electron',
+  'Sistemi di basi di dati, con PostgreSQL',
+  'Tecnologie di accesso ai dati',
+  'Metodologie di sviluppo software: da Agile a DevOps',
+  'Servizi cloud, virtualizzazione e system integration',
+  'Containerizzazione con Docker',
+]
+
+/** Competenze dichiarate nei dati strutturati (knowsAbout): parole chiave brevi, come le cerca chi legge. */
 export const SKILLS = [
   'Sviluppo web',
   'Sviluppo full stack',
   'Animazioni web',
-  'React',
-  'Next.js',
+  'Sicurezza informatica',
+  'Networking',
+  'DevOps',
+  'JavaScript',
   'TypeScript',
+  'React',
+  'Angular',
+  'Next.js',
   'Three.js',
+  'Java',
+  'C#',
+  '.NET',
   'Python',
   'FastAPI',
   'Django',
   'PostgreSQL',
   'Electron',
   'Flutter',
+  'Android',
   'Docker',
+  'Linux',
 ]
 
 /** Gli id delle sezioni: unica fonte per ancore e link interni. */
